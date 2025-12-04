@@ -1,0 +1,32 @@
+{
+	"name": "Hoja de eventos 2",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 619776718456162,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "inicio"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 879061788188280,
+					"parameters": {
+						"layout": "Escena 1"
+					}
+				}
+			],
+			"sid": 589305352210645
+		}
+	],
+	"sid": 516380393680536
+}

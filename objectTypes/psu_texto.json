@@ -1,0 +1,9 @@
+{
+	"name": "psu_texto",
+	"plugin-id": "TextBox",
+	"sid": 870829601823604,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}

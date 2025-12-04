@@ -1,0 +1,9 @@
+{
+	"name": "cpu_texto",
+	"plugin-id": "TextBox",
+	"sid": 332606850092232,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}

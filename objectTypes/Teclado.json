@@ -1,0 +1,12 @@
+{
+	"name": "Teclado",
+	"plugin-id": "Keyboard",
+	"sid": 658884304265492,
+	"singleglobal-inst": {
+		"type": "Teclado",
+		"properties": {},
+		"uid": 10,
+		"sid": 325023908665762,
+		"tags": ""
+	}
+}

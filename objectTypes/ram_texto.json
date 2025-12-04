@@ -1,0 +1,9 @@
+{
+	"name": "ram_texto",
+	"plugin-id": "TextBox",
+	"sid": 766289976886001,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}

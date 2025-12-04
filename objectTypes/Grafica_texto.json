@@ -1,0 +1,9 @@
+{
+	"name": "Grafica_texto",
+	"plugin-id": "TextBox",
+	"sid": 212169468116595,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}

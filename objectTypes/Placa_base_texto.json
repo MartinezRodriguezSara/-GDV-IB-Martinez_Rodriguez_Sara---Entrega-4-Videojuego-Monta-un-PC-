@@ -1,0 +1,9 @@
+{
+	"name": "Placa_base_texto",
+	"plugin-id": "TextBox",
+	"sid": 456653464925084,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}

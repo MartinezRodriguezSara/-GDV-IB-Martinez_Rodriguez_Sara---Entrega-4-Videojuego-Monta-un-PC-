@@ -1,0 +1,23 @@
+{
+	"name": "FondoEnMosaico2",
+	"plugin-id": "TiledBg",
+	"sid": 518957797816466,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"image": {
+		"width": 368,
+		"height": 280,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/webp",
+		"imageSpriteId": 3477524,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}
