@@ -1,0 +1,32 @@
+{
+	"name": "Hoja de eventos 3",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 791160754730658,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "MenudeIncioCreditos"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 140483385446958,
+					"parameters": {
+						"layout": "Menu de inicio"
+					}
+				}
+			],
+			"sid": 681285657038227
+		}
+	],
+	"sid": 908228568083954
+}

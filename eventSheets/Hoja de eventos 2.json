@@ -11,7 +11,7 @@
 					"parameters": {
 						"mouse-button": "left",
 						"click-type": "clicked",
-						"object-clicked": "inicio"
+						"object-clicked": "Comenzar"
 					}
 				}
 			],
@@ -26,6 +26,58 @@
 				}
 			],
 			"sid": 589305352210645
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 196254200923517,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Creditos"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 128010028254335,
+					"parameters": {
+						"layout": "Creditos"
+					}
+				}
+			],
+			"sid": 119007480748662
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 988407979459029,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Crontroles"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 961449434329501,
+					"parameters": {
+						"layout": "Controles"
+					}
+				}
+			],
+			"sid": 603712142512134
 		}
 	],
 	"sid": 516380393680536

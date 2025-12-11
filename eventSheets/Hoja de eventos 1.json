@@ -2,6 +2,16 @@
 	"name": "Hoja de eventos 1",
 	"events": [
 		{
+			"eventType": "variable",
+			"name": "puntos",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 440788745343193
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -153,9 +163,492 @@
 					"parameters": {
 						"state": "enabled"
 					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "ram2",
+					"sid": 105507216118246,
+					"behaviorType": "ArrastrarYSoltar",
+					"parameters": {
+						"state": "enabled"
+					}
 				}
 			],
 			"sid": 530663306311749
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 203983574570616,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Resetear"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 478242167739985,
+					"parameters": {
+						"layout": "Menu de inicio"
+					}
+				}
+			],
+			"sid": 247527240899626
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "Placa_base",
+					"sid": 198610957441154,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Placa_base",
+					"sid": 635468928245152,
+					"parameters": {
+						"object": "SpritePlacaBase"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Placa_base",
+					"sid": 112274468812102,
+					"parameters": {
+						"x": "SpritePlacaBase.x",
+						"y": "SpritePlacaBase.y"
+					}
+				}
+			],
+			"sid": 176831759965730
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "cpu",
+					"sid": 700416236244291,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "cpu",
+					"sid": 728720486769406,
+					"parameters": {
+						"object": "SpriteCPU"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "cpu",
+					"sid": 944412839111011,
+					"parameters": {
+						"x": "SpriteCPU.x",
+						"y": "SpriteCPU.y"
+					}
+				}
+			],
+			"sid": 239734731716676
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "psu",
+					"sid": 662572023556087,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "psu",
+					"sid": 868970379015345,
+					"parameters": {
+						"object": "SpritePsu"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "psu",
+					"sid": 433791425815467,
+					"parameters": {
+						"x": "SpritePsu.x",
+						"y": "SpritePsu.y"
+					}
+				}
+			],
+			"sid": 418327335723452
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "cpu_cooler",
+					"sid": 147320288405817,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "cpu_cooler",
+					"sid": 656600058971843,
+					"parameters": {
+						"object": "SpriteCooler"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "cpu_cooler",
+					"sid": 723333165432900,
+					"parameters": {
+						"x": "SpriteCooler.x",
+						"y": "SpriteCooler.y"
+					}
+				}
+			],
+			"sid": 450679818055040
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "Grafica",
+					"sid": 862601239257281,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Grafica",
+					"sid": 348053978460207,
+					"parameters": {
+						"object": "SpriteGráfica"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Grafica",
+					"sid": 425470317753538,
+					"parameters": {
+						"x": "SpriteGráfica.x",
+						"y": "SpriteGráfica.y"
+					}
+				}
+			],
+			"sid": 154254495991103
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "ram",
+					"sid": 954817478407537,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "ram",
+					"sid": 132350924587932,
+					"parameters": {
+						"object": "SpriteRam"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "ram",
+					"sid": 131427220215851,
+					"parameters": {
+						"x": "SpriteRam.x",
+						"y": "SpriteRam.y"
+					}
+				}
+			],
+			"sid": 311082841786659
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-dragging",
+					"objectClass": "ram2",
+					"sid": 262079163631926,
+					"behaviorType": "ArrastrarYSoltar"
+				},
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "ram2",
+					"sid": 935001434888074,
+					"parameters": {
+						"object": "SpriteRam2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "ram2",
+					"sid": 224678365413993,
+					"parameters": {
+						"x": "SpriteRam2.x",
+						"y": "SpriteRam2.y"
+					}
+				}
+			],
+			"sid": 452432609718003
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "cpu",
+					"sid": 902710167133977,
+					"parameters": {
+						"object": "SpriteCPU"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 738840174141710,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 491917870200104,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 632037957945529
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "cpu_cooler",
+					"sid": 133943508822820,
+					"parameters": {
+						"object": "SpriteCooler"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 463758432327230,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 379655488937016,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 299729944825848
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Grafica",
+					"sid": 467327696652964,
+					"parameters": {
+						"object": "SpriteGráfica"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 256294735354819,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 467312392712243,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 344993896912056
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Placa_base",
+					"sid": 316685023488934,
+					"parameters": {
+						"object": "SpritePlacaBase"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 956161918925654,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 746342233223051,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 900151318170143
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "ram",
+					"sid": 933988707812908,
+					"parameters": {
+						"object": "SpriteRam"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 923494242877675,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 247075338400389,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 548061776265193
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "ram2",
+					"sid": 562167128496819,
+					"parameters": {
+						"object": "SpriteRam2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 102479160024213,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 185917421784465,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 994569214751935
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "psu",
+					"sid": 737205715145004,
+					"parameters": {
+						"object": "SpritePsu"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 374147527719833,
+					"parameters": {
+						"variable": "puntos",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "puntos",
+					"sid": 225741871185217,
+					"parameters": {
+						"text": "puntos"
+					}
+				}
+			],
+			"sid": 382885519647469
 		}
 	],
 	"sid": 435935088789573
